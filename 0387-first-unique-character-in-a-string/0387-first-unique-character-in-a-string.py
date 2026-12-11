@@ -1,13 +1,8 @@
 class Solution:
     def firstUniqChar(self, s: str) -> int:
-        freq = {}
-        for ch in s:
-            if ch in freq:
-                freq[ch] +=1
-            else:
-                freq[ch] =1
+        counts = Counter(s)
         for i,ch in enumerate(s):
-            if freq[ch] ==1:
+            if counts[ch] ==1:
                 return i
         return -1
         
