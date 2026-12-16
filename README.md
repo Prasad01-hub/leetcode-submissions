@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/Prasad01-hub/leetcode-submissions/tree/master/0217-contains-duplicate) |
 | [0349-intersection-of-two-arrays](https://github.com/Prasad01-hub/leetcode-submissions/tree/master/0349-intersection-of-two-arrays) |
 | [0560-subarray-sum-equals-k](https://github.com/Prasad01-hub/leetcode-submissions/tree/master/0560-subarray-sum-equals-k) |
+| [0682-baseball-game](https://github.com/Prasad01-hub/leetcode-submissions/tree/master/0682-baseball-game) |
 | [0977-squares-of-a-sorted-array](https://github.com/Prasad01-hub/leetcode-submissions/tree/master/0977-squares-of-a-sorted-array) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/Prasad01-hub/leetcode-submissions/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/Prasad01-hub/leetcode-submissions/tree/master/2215-find-the-difference-of-two-arrays) |
@@ -100,10 +101,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Prasad01-hub/leetcode-submissions/tree/master/0020-valid-parentheses) |
+| [0682-baseball-game](https://github.com/Prasad01-hub/leetcode-submissions/tree/master/0682-baseball-game) |
 | [2390-removing-stars-from-a-string](https://github.com/Prasad01-hub/leetcode-submissions/tree/master/2390-removing-stars-from-a-string) |
 ## Simulation
 |  |
 | ------- |
+| [0682-baseball-game](https://github.com/Prasad01-hub/leetcode-submissions/tree/master/0682-baseball-game) |
 | [2390-removing-stars-from-a-string](https://github.com/Prasad01-hub/leetcode-submissions/tree/master/2390-removing-stars-from-a-string) |
 ## Sliding Window
 |  |
