@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0387-first-unique-character-in-a-string](https://github.com/Prasad01-hub/leetcode-submissions/tree/master/0387-first-unique-character-in-a-string) |
 | [0520-detect-capital](https://github.com/Prasad01-hub/leetcode-submissions/tree/master/0520-detect-capital) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/Prasad01-hub/leetcode-submissions/tree/master/0557-reverse-words-in-a-string-iii) |
+| [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Prasad01-hub/leetcode-submissions/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1768-merge-strings-alternately](https://github.com/Prasad01-hub/leetcode-submissions/tree/master/1768-merge-strings-alternately) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/Prasad01-hub/leetcode-submissions/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/Prasad01-hub/leetcode-submissions/tree/master/2114-maximum-number-of-words-found-in-sentences) |
@@ -102,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/Prasad01-hub/leetcode-submissions/tree/master/0020-valid-parentheses) |
 | [0682-baseball-game](https://github.com/Prasad01-hub/leetcode-submissions/tree/master/0682-baseball-game) |
+| [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Prasad01-hub/leetcode-submissions/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [2390-removing-stars-from-a-string](https://github.com/Prasad01-hub/leetcode-submissions/tree/master/2390-removing-stars-from-a-string) |
 ## Simulation
 |  |
