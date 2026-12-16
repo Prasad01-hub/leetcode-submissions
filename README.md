@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Prasad01-hub/leetcode-submissions/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0014-longest-common-prefix](https://github.com/Prasad01-hub/leetcode-submissions/tree/master/0014-longest-common-prefix) |
+| [0020-valid-parentheses](https://github.com/Prasad01-hub/leetcode-submissions/tree/master/0020-valid-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Prasad01-hub/leetcode-submissions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0038-count-and-say](https://github.com/Prasad01-hub/leetcode-submissions/tree/master/0038-count-and-say) |
 | [0049-group-anagrams](https://github.com/Prasad01-hub/leetcode-submissions/tree/master/0049-group-anagrams) |
@@ -98,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/Prasad01-hub/leetcode-submissions/tree/master/0020-valid-parentheses) |
 | [2390-removing-stars-from-a-string](https://github.com/Prasad01-hub/leetcode-submissions/tree/master/2390-removing-stars-from-a-string) |
 ## Simulation
 |  |
@@ -121,4 +123,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1009-complement-of-base-10-integer](https://github.com/Prasad01-hub/leetcode-submissions/tree/master/1009-complement-of-base-10-integer) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/Prasad01-hub/leetcode-submissions/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
