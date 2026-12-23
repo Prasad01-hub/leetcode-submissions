@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Prasad01-hub/leetcode-submissions/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/Prasad01-hub/leetcode-submissions/tree/master/0035-search-insert-position) |
 | [0049-group-anagrams](https://github.com/Prasad01-hub/leetcode-submissions/tree/master/0049-group-anagrams) |
+| [0137-single-number-ii](https://github.com/Prasad01-hub/leetcode-submissions/tree/master/0137-single-number-ii) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Prasad01-hub/leetcode-submissions/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0217-contains-duplicate](https://github.com/Prasad01-hub/leetcode-submissions/tree/master/0217-contains-duplicate) |
 | [0349-intersection-of-two-arrays](https://github.com/Prasad01-hub/leetcode-submissions/tree/master/0349-intersection-of-two-arrays) |
@@ -134,6 +135,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0137-single-number-ii](https://github.com/Prasad01-hub/leetcode-submissions/tree/master/0137-single-number-ii) |
 | [1009-complement-of-base-10-integer](https://github.com/Prasad01-hub/leetcode-submissions/tree/master/1009-complement-of-base-10-integer) |
 ## Bracket Sequences
 |  |
