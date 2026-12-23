@@ -1,6 +1,6 @@
 class Solution:
     def singleNumber(self, nums: list[int]) -> int:
-        
+        res = 0
         for num in nums:
-            if nums.count(num)==1:
-                return num
+            res ^= num
+        return res
